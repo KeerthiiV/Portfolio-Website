@@ -63,7 +63,6 @@ Through this project, I gained practical experience in:
 
 ## 🔮 Future Improvements
 
-- [ ] Add a personal profile photograph.
 - [ ] Improve accessibility and responsiveness.
 - [ ] Refine the UI and user experience.
 - [ ] Add more project details and working links.
