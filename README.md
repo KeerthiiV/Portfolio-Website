@@ -54,7 +54,7 @@ Through this project, I gained practical experience in:
 1. Clone the repository:
 
    ```bash
-   git clone YOUR_REPOSITORY_URL
+   git clone [(https://github.com/KeerthiiV/Portfolio-Website.git)]
    ```
 
 2. Open the project folder in Visual Studio Code.
@@ -69,8 +69,3 @@ Through this project, I gained practical experience in:
 - [ ] Add more project details and working links.
 - [ ] Improve overall code organisation.
 
----
-
-**Developed by Keerthi V**
-
-[GitHub Profile](https://github.com/KeerthiiV)
