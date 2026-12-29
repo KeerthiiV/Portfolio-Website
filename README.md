@@ -9,7 +9,7 @@ A responsive personal portfolio website developed during my web development inte
 
 ## 🌍 Live Demo
 
-🔗 **[View Live Website](YOUR_LIVE_DEMO_URL)**
+🔗 **[View Live Website]()**
 
 ## ✨ Key Features
 
@@ -24,9 +24,9 @@ A responsive personal portfolio website developed during my web development inte
 
 ## 🖼️ Screenshots
 
-<img width="960" height="504" alt="{C207F999-FCD6-4831-9DC7-9DE32BF3B001}" src="https://github.com/user-attachments/assets/e81ec357-ecf5-4d7f-9ede-e70419656000" />
+<img width="960" height="409" alt="1" src="https://github.com/user-attachments/assets/c08e8e97-4b11-47de-8e08-95b1ef890551" />
+<img width="960" height="410" alt="2" src="https://github.com/user-attachments/assets/9001d423-ddab-4464-bcf4-4d318fc351cc" />
 
-<img width="960" height="504" alt="{9BDF3853-79AE-43EF-A108-BA7EFF322948}" src="https://github.com/user-attachments/assets/9cb7bd16-b78d-467d-9959-469586906c8b" />
 
 
 ## 🛠️ Tech Stack & Tools
