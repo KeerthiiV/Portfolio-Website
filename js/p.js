@@ -1,4 +1,4 @@
-const words = ["Python Full Stack Developer", "MCA Student", "Problem Solver", "Tech Enthusiast"];
+const words = ["Python Full Stack Developer", "MCA Graduate", "Problem Solver", "Tech Enthusiast"];
         let i = 0, j = 0, isDeleting = false;
         function type() {
             const current = words[i];
