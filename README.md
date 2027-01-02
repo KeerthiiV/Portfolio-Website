@@ -24,8 +24,10 @@ A responsive personal portfolio website developed during my web development inte
 
 ## 🖼️ Screenshots
 
-<img width="960" height="409" alt="1" src="https://github.com/user-attachments/assets/c08e8e97-4b11-47de-8e08-95b1ef890551" />
-<img width="960" height="410" alt="2" src="https://github.com/user-attachments/assets/9001d423-ddab-4464-bcf4-4d318fc351cc" />
+
+<img width="960" height="415" alt="1" src="https://github.com/user-attachments/assets/32b02a66-6888-4f51-a2c0-ac4e09c61143" />
+
+<img width="960" height="411" alt="project" src="https://github.com/user-attachments/assets/391b6b00-c931-4051-ac71-c54174de081b" />
 
 
 
